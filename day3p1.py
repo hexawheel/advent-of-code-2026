@@ -21,12 +21,8 @@ for coord in ios:
     for c in range(col+1, width):
         if data[row][c] == '#':
             fos.append(c)
-    # print(fos)
     for x in fos:
-        # print("row", x)
         for y in range(row+1, width):
-            # print("col", y)
             if y-row == x-col and data[y][x] == '#' and data[y][col] == '#':
-                # print("found", col, row)
                 count += 1
 print(count)
